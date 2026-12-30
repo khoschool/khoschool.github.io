@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khoschool.github.io/sitemap.xml
